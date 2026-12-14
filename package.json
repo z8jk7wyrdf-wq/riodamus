@@ -1,0 +1,8 @@
+{
+  "name": "riodamus",
+  "version": "1.0.0",
+  "private": true,
+  "description": "RioDamus live football analytics and next-goal prediction dashboard",
+  "scripts": { "start": "node server.mjs" },
+  "engines": { "node": ">=18" }
+}
